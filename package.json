@@ -1,0 +1,21 @@
+{
+  "name": "whitelabel",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "server:mock": "node ./node_modules/json-server/lib/cli/bin.js --watch server/db.json --host 127.0.0.1 --port 3001"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.10.1",
+    "json-server": "^0.17.4",
+    "nuxt": "^4.4.2",
+    "pinia": "^3.0.2",
+    "vue": "^3.5.30",
+    "vue-router": "^5.0.4"
+  }
+}

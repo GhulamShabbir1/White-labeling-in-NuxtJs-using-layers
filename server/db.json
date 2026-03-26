@@ -1,0 +1,117 @@
+{
+  "users": [
+    {
+      "id": 5,
+      "name": "Hassaan Khan",
+      "email": "hassaan@user.com",
+      "password": "1234",
+      "customization": "pso"
+    },
+    {
+      "id": 1,
+      "name": "Ahmed Khan",
+      "email": "hbl@user.com",
+      "password": "1234",
+      "customization": "hbl"
+    },
+    {
+      "id": 2,
+      "name": "Sara Ali",
+      "email": "ubl@user.com",
+      "password": "1234",
+      "customization": "ubl"
+    },
+    {
+      "id": 3,
+      "name": "Usman Raza",
+      "email": "pso@user.com",
+      "password": "1234",
+      "customization": "pso"
+    },
+    {
+      "id": 4,
+      "name": "Default User",
+      "email": "default@user.com",
+      "password": "1234",
+      "customization": null
+    }
+  ],
+  "customizations": [
+    {
+      "id": 1,
+      "key": "hbl",
+      "name": "HBL",
+      "logo": "/brands/hbl-logo.svg",
+      "tagline": "Jahan Imkaan - Banking Beyond Boundaries",
+      "theme": {
+        "primary": "#006747",
+        "primaryLight": "#00895e",
+        "primaryDark": "#004d35",
+        "background": "#f0faf5",
+        "surface": "#ffffff",
+        "text": "#1a2e23",
+        "textMuted": "#5a7a6a",
+        "accent": "#00c853",
+        "gradient": "linear-gradient(135deg, #006747 0%, #00c853 100%)"
+      },
+      "font": "'Inter', sans-serif"
+    },
+    {
+      "id": 2,
+      "key": "ubl",
+      "name": "UBL",
+      "logo": "/brands/ubl-logo.svg",
+      "tagline": "You First - Your Trusted Banking Partner",
+      "theme": {
+        "primary": "#0033a0",
+        "primaryLight": "#1a5ccc",
+        "primaryDark": "#002070",
+        "background": "#f0f4fc",
+        "surface": "#ffffff",
+        "text": "#1a1f33",
+        "textMuted": "#5a6380",
+        "accent": "#4d90fe",
+        "gradient": "linear-gradient(135deg, #0033a0 0%, #4d90fe 100%)"
+      },
+      "font": "'Roboto', sans-serif"
+    },
+    {
+      "id": 3,
+      "key": "pso",
+      "name": "PSO",
+      "logo": "/brands/pso-logo.svg",
+      "tagline": "Fueling Progress - Energy for Pakistan",
+      "theme": {
+        "primary": "#d4272e",
+        "primaryLight": "#e85555",
+        "primaryDark": "#a11e23",
+        "background": "#fef5f5",
+        "surface": "#ffffff",
+        "text": "#2a1a1a",
+        "textMuted": "#806060",
+        "accent": "#ff6b35",
+        "gradient": "linear-gradient(135deg, #d4272e 0%, #ff6b35 100%)"
+      },
+      "font": "'Outfit', sans-serif"
+    },
+    {
+      "id": 4,
+      "key": "hassaan",
+      "name": "hassaan",
+      "logo": "/brands/pso-logo.svg",
+      "tagline": "Fueling Progress - Energy for Pakistan",
+      "theme": {
+        "primary": "#0033a0",
+        "primaryLight": "#1a5ccc",
+        "primaryDark": "#002070",
+        "background": "#f0f4fc",
+        "surface": "#ffffff",
+        "text": "#2a1a1a",
+        "textMuted": "#806060",
+        "accent": "#ff6b35",
+        "gradient": "linear-gradient(135deg, #006747 0%, #00c853 100%)"
+      },
+      "font": "'Outfit', sans-serif"
+    }
+  ]
+}
